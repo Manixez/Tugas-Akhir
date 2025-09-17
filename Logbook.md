@@ -2,10 +2,9 @@
 
 ## September
 
-### 2024-08-30
-- Developing the new feature
-- Fixing the bug
-    ```
-    def test():
-        pass
-    ```
+### 2024-09-14
+- Memulai membaca paper
+
+### 2024-09-15
+- Meresume paper
+
